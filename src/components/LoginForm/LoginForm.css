@@ -1,0 +1,142 @@
+/* Base container for desktop/tablet */
+.div-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    gap: 20px;
+}
+
+/* Image beside form on large screens */
+.login-image {
+    height: 60vh;
+    width: 60vh;
+    border-radius: 10px;
+    margin-left: 20px;
+}
+
+/* Form box */
+.form-container {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+/* Responsive for tablet and up (optional override) */
+@media screen and (min-width: 579px) {
+    .form-container {
+        width: 800px;
+        margin: 50px;
+    }
+}
+
+/* Brand logo inside form */
+.form-brand-image {
+    height: 150px;
+    width: 150px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Label style */
+.label {
+    font-size: 18px;
+    font-family: "calibri";
+    font-weight: bold;
+}
+
+/* Input boxes */
+.input-box {
+    width: 80%;
+    height: 30px;
+    background-color: #f0f0f0;
+    font-size: 14px;
+    font-family: "calibri";
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Username/password field group */
+.user-name,
+.pass-word {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    width: 80%;
+}
+
+/* Submit button */
+.login-button {
+    border-radius: 10px;
+    width: 150px;
+    height: 35px;
+    background-color: #1d89ed;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: "calibri";
+    color: white;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+/* 🔽 Mobile Portrait (≤ 479px) */
+@media screen and (max-width: 479px) {
+    .div-container {
+        flex-direction: column;
+        padding: 10px;
+        height: 100vh;
+    }
+
+    .login-image {
+        display: none; /* hide image */
+    }
+
+    .form-container {
+        width: 100%;
+        margin: 0;
+        border-radius: 0;
+        padding: 20px;
+        box-shadow: none;
+
+        /* Make background as the login image */
+        background-image: url("https://t4.ftcdn.net/jpg/04/60/71/01/240_F_460710131_YkD6NsivdyYsHupNvO3Y8MPEwxTAhORh.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        backdrop-filter: brightness(0.95);
+    }
+    .label{
+        color:white;
+    }
+    .input-box{
+        width:80%;
+        align-items:center;
+    }
+    .form-brand-image {
+        height: 100px;
+        width: 100px;
+    }
+
+    .user-name,
+    .pass-word {
+        width: 100%;
+        margin-left:30px;
+    }
+
+    .login-button {
+        width: 100px;
+        border-color:blue;
+
+
+    }
+}
+.error-msg{
+    color:red;
+}

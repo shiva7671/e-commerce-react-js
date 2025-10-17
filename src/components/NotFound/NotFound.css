@@ -1,0 +1,12 @@
+.error-image-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    width:100%;
+}
+
+.error-image{
+    height:50vh;
+    width:50vh;
+    text-align:center;
+}
